@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0198-house-robber](https://github.com/Poojav21/leetcode-soultions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Poojav21/leetcode-soultions/tree/master/0213-house-robber-ii) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Poojav21/leetcode-soultions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0724-find-pivot-index](https://github.com/Poojav21/leetcode-soultions/tree/master/0724-find-pivot-index) |
 ## Dynamic Programming
 |  |
@@ -16,4 +17,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Poojav21/leetcode-soultions/tree/master/0724-find-pivot-index) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Poojav21/leetcode-soultions/tree/master/0215-kth-largest-element-in-an-array) |
+## Sorting
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Poojav21/leetcode-soultions/tree/master/0215-kth-largest-element-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Poojav21/leetcode-soultions/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Poojav21/leetcode-soultions/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
